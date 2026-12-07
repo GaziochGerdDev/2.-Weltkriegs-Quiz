@@ -64,7 +64,7 @@ function checkAnswers() {
     document.getElementById("when-select").style.color = "white";
     let sentence = "Wohnst du etwa in der USA?";
     let color = "red";
-    if(points >= 2){
+    if(points >= 1){
         sentence = "Schade.";
         color = "orange";
     }
